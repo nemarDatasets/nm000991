@@ -1,0 +1,39 @@
+{
+  "Name": "\"A single cortical circuit implements fast and slow visual search\": minimally processed data",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Pagnotta, Mattia Federico",
+    "Zhuang, Haojun",
+    "Slama, Katarina",
+    "King-Stephens, David",
+    "Laxer, Kenneth D.",
+    "Endestad, Tor",
+    "Solbakk, Anne-Kristin",
+    "Lin, Jack J.",
+    "Knight, Robert T."
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "All patients provided written informed consent to participate in this study, which was approved by the Institutional Review Boards of the participating hospitals, as well as the Committee for the Protection of Human Subjects at the University of California, Berkeley. In Norway, the study was also approved by the Regional Committees for Medical and Health Research Ethics. (biorxiv_jats:10.64898/2026.09.09.750509)"
+  ],
+  "ReferencesAndLinks": [
+    "https://zenodo.org/records/24424681",
+    "https://doi.org/10.64898/2026.09.09.750509"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/24424681",
+      "DOI": "doi:10.5281/zenodo.24424680"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
