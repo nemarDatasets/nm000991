@@ -1,6 +1,10 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "\"A single cortical circuit implements fast and slow visual search\": minimally processed data",
+  "description": "Intracranial EEG recordings from 19 epilepsy patients performing a visual search task with pop-out and search trials. The data are minimally processed: line noise was notch-filtered and recordings acquired at 5000 Hz were downsampled to 1000 Hz. They were converted to BrainVision format with task events, bad-segment annotations, and MNI-space electrode positions. The dataset supports study of a cortical circuit underlying fast and slow visual search.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Pagnotta, Mattia Federico": {
       "orcid": "0000-0003-0304-7253",
@@ -21,6 +25,30 @@
     "Lin, Jack J.": {},
     "Knight, Robert T.": {}
   },
+  "keywords": [
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "visual search"
+    },
+    {
+      "term": "pop-out"
+    },
+    {
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
+    },
+    {
+      "term": "stereo-EEG"
+    },
+    {
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.24424680",
@@ -41,28 +69,15 @@
       "identifier": "https://nemar.org/dataset/nm000991",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.21105/joss.01896",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "10.1038/s41597-019-0105-7",
-      "identifier_type": "DOI",
-      "relation_type": "References"
     }
   ],
-  "title": "\"A single cortical circuit implements fast and slow visual search\": minimally processed data",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
-    "3.70 GB (39 files)"
+    "3.83 GB (45 files)"
   ],
   "formats": [
     ".eeg",
@@ -72,23 +87,6 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "Minimally processed intracranial electrophysiology data from patients with epilepsy, accompanying a study of how a single cortical circuit implements both fast and slow visual search. Data were collected at several hospitals in the United States and Norway and organized in BIDS format. The dataset supports analyses of neural dynamics during visual search.",
-  "keywords": [
-    {
-      "term": "intracranial EEG"
-    },
-    {
-      "term": "electrocorticography"
-    },
-    {
-      "term": "visual search"
-    },
-    {
-      "term": "epilepsy"
-    },
-    {
-      "term": "cortical circuits"
-    }
-  ],
-  "source_hash": "90f0e23731657cf53daf8bfb8874221098cadf80cf27bbca7535c838cb226370"
+  "methods_description": "Intracranial EEG (SEEG/ECoG) was recorded at three clinical sites during a visual search task. Source recordings were notch-filtered at the line frequency and its harmonics and downsampled from 5000 Hz to 1000 Hz. Files were converted from FIF to BrainVision format (float32, microvolts) without further filtering, re-referencing, or resampling. Per-file amplitude scaling was corrected where headers were inconsistent.",
+  "source_hash": "96c34a3ca7de96aa2bcaf61aec518c92c2978116a201aced14459cf5eadcb415"
 }
