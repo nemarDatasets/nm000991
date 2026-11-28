@@ -1,7 +1,7 @@
 {
   "Name": "\"A single cortical circuit implements fast and slow visual search\": minimally processed data",
   "BIDSVersion": "1.9.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "Authors": [
     "Pagnotta, Mattia Federico",
     "Zhuang, Haojun",
@@ -15,15 +15,18 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "MNE-BIDS",
-      "Version": "0.20.0",
-      "CodeURL": "https://mne.tools/mne-bids/"
+      "Name": "Source authors' minimal processing (Pagnotta et al.)",
+      "Description": "Released by the authors as 'minimally processed' data (*_postproc_raw.fif): power-line noise attenuated by notch-filtering the line frequency and its harmonics; recordings acquired at 5000 Hz downsampled to 1000 Hz. Full details are in Slama et al. 2021, as cited by the authors."
+    },
+    {
+      "Name": "nemar-digestion-framework (re-conversion 2026-11-28)",
+      "Description": "FIF to BrainVision (IEEE float32, microvolts). No filtering, re-referencing or resampling. Per-file amplitude scale as documented in the README."
     }
   ],
   "License": "CC-BY-4.0",
   "Version": "1.0.0",
   "EthicsApprovals": [
-    "All patients provided written informed consent to participate in this study, which was approved by the Institutional Review Boards of the participating hospitals, as well as the Committee for the Protection of Human Subjects at the University of California, Berkeley. In Norway, the study was also approved by the Regional Committees for Medical and Health Research Ethics. (biorxiv_jats:10.64898/2026.09.09.750509)"
+    "All patients provided written informed consent to participate in this study, which was approved by the Institutional Review Boards of the participating hospitals, as well as the Committee for the Protection of Human Subjects at the University of California, Berkeley. In Norway, the study was also approved by the Regional Committees for Medical and Health Research Ethics."
   ],
   "ReferencesAndLinks": [
     "https://zenodo.org/records/24424681",
@@ -35,5 +38,5 @@
       "DOI": "doi:10.5281/zenodo.24424680"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Cite the Zenodo record (doi:10.5281/zenodo.24424680) and Pagnotta et al., 'A single cortical circuit implements fast and slow visual search' (preprint doi:10.64898/2026.09.09.750509)."
 }

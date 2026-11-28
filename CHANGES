@@ -1,2 +1,6 @@
 1.0.0 2026-11-26
   - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).
+  - 2026-11-28: Re-converted from the source FIF files: 19 participants named by source patient code (the first conversion merged patients into 16 subjects).
+  - 2026-11-28: Amplitude corrected: 12 recordings were written a factor 1e6 too large because the source header declares volts for values stored in microvolts.
+  - 2026-11-28: Task events, bad segments and MNI electrode positions carried over from the source; task label `visualsearch`; DatasetType derivative.
+  - 2026-11-28: Manufacturer, reference and power-line frequency set to n/a (not stated per file by the source); README rewritten from the source.

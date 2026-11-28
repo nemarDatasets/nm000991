@@ -1,0 +1,5 @@
+{
+  "iEEGCoordinateSystem": "Other",
+  "iEEGCoordinateUnits": "mm",
+  "iEEGCoordinateSystemDescription": "MNI space as provided by the source (FieldTrip electrode structure 'elec_mni_frv' in vst_elec/CP17_elec_mni.mat; coordsys field 'mni'). The template is not named by the source."
+}

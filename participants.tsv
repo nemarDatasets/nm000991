@@ -1,17 +1,20 @@
-participant_id	age	sex	hand	weight	height
-sub-07	n/a	n/a	n/a	n/a	n/a
-sub-08	n/a	n/a	n/a	n/a	n/a
-sub-09	n/a	n/a	n/a	n/a	n/a
-sub-10	n/a	n/a	n/a	n/a	n/a
-sub-11	n/a	n/a	n/a	n/a	n/a
-sub-12	n/a	n/a	n/a	n/a	n/a
-sub-13	n/a	n/a	n/a	n/a	n/a
-sub-14	n/a	n/a	n/a	n/a	n/a
-sub-15	n/a	n/a	n/a	n/a	n/a
-sub-16	n/a	n/a	n/a	n/a	n/a
-sub-17	n/a	n/a	n/a	n/a	n/a
-sub-18	n/a	n/a	n/a	n/a	n/a
-sub-19	n/a	n/a	n/a	n/a	n/a
-sub-21	n/a	n/a	n/a	n/a	n/a
-sub-23	n/a	n/a	n/a	n/a	n/a
-sub-24	n/a	n/a	n/a	n/a	n/a
+participant_id	species
+sub-CP16	homo sapiens
+sub-CP17	homo sapiens
+sub-CP19	homo sapiens
+sub-CP21	homo sapiens
+sub-CP23	homo sapiens
+sub-CP24	homo sapiens
+sub-IR32	homo sapiens
+sub-IR35	homo sapiens
+sub-IR39	homo sapiens
+sub-IR41	homo sapiens
+sub-IR43	homo sapiens
+sub-IR44	homo sapiens
+sub-IR45	homo sapiens
+sub-IR57	homo sapiens
+sub-IR63	homo sapiens
+sub-IR66	homo sapiens
+sub-IR71	homo sapiens
+sub-IR72	homo sapiens
+sub-OS12	homo sapiens

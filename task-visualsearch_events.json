@@ -1,0 +1,30 @@
+{
+  "onset": {
+    "Description": "Event time from the start of the file (source sample index / sampling frequency)",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Length of a bad segment; n/a for task events",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Task event named after the source VST_readme.txt (condition/event), or bad_segment for a sample range listed in the source vst_badtrials file",
+    "Levels": {
+      "popout/sample_on": "source event ID 1",
+      "popout/sample_off": "source event ID 3",
+      "popout/stimulus_on": "source event ID 5",
+      "popout/stimulus_off": "source event ID 7",
+      "search/sample_on": "source event ID 2",
+      "search/sample_off": "source event ID 4",
+      "search/stimulus_on": "source event ID 6",
+      "search/stimulus_off": "source event ID 8",
+      "bad_segment": "sample range listed in the source vst_badtrials file (duration given)"
+    }
+  },
+  "value": {
+    "Description": "Event ID in the source events array"
+  },
+  "sample": {
+    "Description": "Zero-based sample index in this file, as stored in the source"
+  }
+}
