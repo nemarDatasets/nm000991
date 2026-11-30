@@ -38,5 +38,6 @@
       "DOI": "doi:10.5281/zenodo.24424680"
     }
   ],
-  "HowToAcknowledge": "Cite the Zenodo record (doi:10.5281/zenodo.24424680) and Pagnotta et al., 'A single cortical circuit implements fast and slow visual search' (preprint doi:10.64898/2026.09.09.750509)."
+  "HowToAcknowledge": "Cite the Zenodo record (doi:10.5281/zenodo.24424680) and Pagnotta et al., 'A single cortical circuit implements fast and slow visual search' (preprint doi:10.64898/2026.09.09.750509).",
+  "DatasetDOI": "10.82901/nemar.nm000991"
 }
