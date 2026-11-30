@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "\"A single cortical circuit implements fast and slow visual search\": minimally processed data",
-  "description": "Intracranial EEG recordings from 19 epilepsy patients performing a visual search task with pop-out and search trials. The data are minimally processed: line noise was notch-filtered and recordings acquired at 5000 Hz were downsampled to 1000 Hz. They were converted to BrainVision format with task events, bad-segment annotations, and MNI-space electrode positions. The dataset supports study of a cortical circuit underlying fast and slow visual search.",
+  "description": "Intracranial EEG recordings from 19 epilepsy patients performing a visual search task with pop-out and search trials. The release contains minimally processed continuous recordings at 1000 Hz, with line-noise notch filtering and downsampling from 5000 Hz applied by the source authors. Task events, bad-segment annotations and MNI-space electrode positions are included. The data support research on how a single cortical circuit implements fast and slow visual search.",
+  "methods_description": "Intracranial EEG (SEEG and ECoG) was recorded from epilepsy patients at three clinical sites using Nihon Kohden and NicoletOne/Atlas systems. Recordings acquired at 5000 Hz were downsampled to 1000 Hz, and the line frequency and its harmonics were notch-filtered. The source FIF files were converted to BrainVision format without further filtering, re-referencing or resampling. Amplitudes were rescaled to microvolts where needed.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -33,7 +34,7 @@
       "term": "visual search"
     },
     {
-      "term": "pop-out"
+      "term": "pop-out search"
     },
     {
       "term": "Epilepsy",
@@ -77,16 +78,16 @@
     "ieeg"
   ],
   "sizes": [
-    "3.83 GB (45 files)"
+    "7.41 GB (77 files)"
   ],
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "methods_description": "Intracranial EEG (SEEG/ECoG) was recorded at three clinical sites during a visual search task. Source recordings were notch-filtered at the line frequency and its harmonics and downsampled from 5000 Hz to 1000 Hz. Files were converted from FIF to BrainVision format (float32, microvolts) without further filtering, re-referencing, or resampling. Per-file amplitude scaling was corrected where headers were inconsistent.",
-  "source_hash": "96c34a3ca7de96aa2bcaf61aec518c92c2978116a201aced14459cf5eadcb415"
+  "source_hash": "b98d3138e4c56abb60eb4247e2996d8e1b6431060ebdf4e92ac67149a0e0bc3d"
 }
